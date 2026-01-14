@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+[x-cloak] {
+    display: none !important;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    padding-top: 0;
+}
+/* ===== COFFEE THEME ===== */
+.text-coffee {
+    color: #4b280a;
+}
+
+.accent-coffee {
+    accent-color: #6d4c41;
+}
+
+.label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #4b280a;
+}
+
+.input-premium {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #d7ccc8;
+    background: #fafafa;
+    transition: all 0.25s ease;
+}
+
+.input-premium:focus {
+    outline: none;
+    border-color: #6d4c41;
+    box-shadow: 0 0 0 3px rgba(109, 76, 65, 0.2);
+    background: #fff;
+}
+
+.btn-premium {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #4e342e, #6d4c41);
+    color: white;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(78, 52, 46, 0.35);
+}
+
+.link-coffee {
+    color: #6d4c41;
+    font-weight: 500;
+}
+
+.link-coffee:hover {
+    text-decoration: underline;
+}
+
+.link-register {
+    display: inline-block;
+    margin-top: 6px;
+    font-weight: 600;
+    color: #4b280a;
+}
+
